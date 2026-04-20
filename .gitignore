@@ -1,0 +1,15 @@
+# Local-only reference material (do not commit)
+*.pdf
+*.epub
+*.mobi
+
+# Cached extractions (kept outside repo, but belt-and-suspenders)
+.cache/
+*.raw.txt
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
